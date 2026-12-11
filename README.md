@@ -35,3 +35,4 @@ No Node.js, build command or backend is required. Google Fonts are loaded online
 
 ## Important accuracy note
 This portfolio describes self-driven learning projects. It does not claim company employment, internship experience, fabricated test counts, pass percentages, or unverified results. Update project coverage if the repository code changes.
+![alt text](image.png)
